@@ -42,8 +42,8 @@ export default function WorkExperience() {
             className="rounded-xl border border-[var(--card-border)] bg-[var(--card-bg)] p-4 pl-5 text-left"
             style={{ borderLeft: `3px solid ${item.color}` }}
           >
-            <p className="text-sm font-medium text-[var(--heading)]">{item.title}</p>
-            <p className="mt-1 text-xs text-[var(--muted)]">{item.subtitle}</p>
+            <p className="text-base font-medium text-[var(--heading)]">{item.title}</p>
+            <p className="mt-1 text-sm text-[var(--muted)]">{item.subtitle}</p>
           </div>
         ))}
       </div>

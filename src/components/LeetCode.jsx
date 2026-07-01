@@ -1,38 +1,56 @@
 import { useEffect, useState } from 'react'
 
 const USERNAME = 'chandu_kotoju'
+const CACHE_KEY = `leetcode-stats-${USERNAME}`
+const CACHE_TTL = 60 * 60 * 1000 // 1 hour
+
+function readCache() {
+  try {
+    const cached = JSON.parse(localStorage.getItem(CACHE_KEY))
+
+    if (cached && Date.now() - cached.savedAt < CACHE_TTL) {
+      return cached.data
+    }
+  } catch {
+    // ignore malformed cache
+  }
+
+  return null
+}
+
+function writeCache(data) {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify({ data, savedAt: Date.now() }))
+  } catch {
+    // ignore storage quota errors
+  }
+}
 
 export default function LeetCode() {
-  const [data, setData] = useState(null)
+  const [data, setData] = useState(() => readCache())
   const [error, setError] = useState(false)
 
   useEffect(() => {
+    if (data) return
+
     let cancelled = false
 
-    Promise.all([
-      fetch(`https://alfa-leetcode-api.onrender.com/${USERNAME}/solved`).then((r) =>
-        r.json()
-      ),
-      fetch(`https://alfa-leetcode-api.onrender.com/${USERNAME}`).then((r) =>
-        r.json()
-      ),
-    ])
-      .then(([solved, profile]) => {
+    fetch('/api/leetcode-stats')
+      .then((r) => {
+        if (!r.ok) throw new Error(`stats request failed: ${r.status}`)
+        return r.json()
+      })
+      .then((fresh) => {
         if (cancelled) return
-        setData({
-          total: solved.solvedProblem ?? solved.totalSolved,
-          easy: solved.easySolved,
-          medium: solved.mediumSolved,
-          hard: solved.hardSolved,
-          ranking: profile.ranking,
-        })
+        writeCache(fresh)
+        setData(fresh)
       })
       .catch(() => !cancelled && setError(true))
 
     return () => {
       cancelled = true
     }
-  }, [])
+  }, [data])
 
   const stats = data && [
     { label: 'Total Solved', value: data.total, color: 'var(--accent)' },
@@ -58,9 +76,9 @@ export default function LeetCode() {
         </a>
       </p>
 
-      {error && (
+      {error && !data && (
         <p className="text-sm text-[var(--muted)]">
-          Couldn't load live stats right now.
+          Couldn't load live stats right now — check back later.
         </p>
       )}
 

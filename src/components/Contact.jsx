@@ -2,7 +2,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-16 text-left">
       <h2 className="mb-3 text-lg font-medium text-[var(--heading)]">Contact</h2>
-      <p className="max-w-md text-sm leading-relaxed text-[var(--muted)]">
+      <p className="max-w-md text-base leading-relaxed text-[var(--muted)]">
         I'm currently looking to join a cross-functional team that values
         clean architecture and AI-powered automation as much as I do.
       </p>

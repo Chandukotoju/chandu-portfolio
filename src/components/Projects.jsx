@@ -84,13 +84,13 @@ export default function Projects() {
             <h3 className="mb-1 text-lg font-medium text-[var(--heading)]">
               {project.title}
             </h3>
-            <p className="mb-2 text-sm font-medium text-[var(--text)]">
+            <p className="mb-2 text-base font-medium text-[var(--text)]">
               {project.tagline}
             </p>
             <p className="mb-3 text-xs font-medium" style={{ color: project.color }}>
               {project.tools}
             </p>
-            <ul className="space-y-1.5 text-sm leading-relaxed text-[var(--muted)]">
+            <ul className="space-y-1.5 text-base leading-relaxed text-[var(--muted)]">
               {project.points.map((point, j) => (
                 <li key={j} className="flex gap-2">
                   <span style={{ color: project.color }}>•</span>

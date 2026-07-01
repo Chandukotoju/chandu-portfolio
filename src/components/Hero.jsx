@@ -22,7 +22,7 @@ export default function Hero() {
         <span className="ml-1 inline-block h-5 w-[2px] animate-pulse bg-[var(--accent)] align-middle" />
       </h2>
 
-      <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[var(--muted)]">
+      <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[var(--muted)]">
         Backend Engineer with 1+ year of experience building scalable
         serverless microservices on AWS (Lambda, API Gateway, SQS, Step
         Functions). Skilled in Node.js, multi-LLM integration (Gemini,
