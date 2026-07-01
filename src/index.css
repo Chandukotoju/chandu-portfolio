@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  --bg: #f5f3fb;
+  --text: #57536b;
+  --heading: #1a1625;
+  --muted: #6b6680;
+  --accent: #8b5cf6;
+  --accent-soft: #c4b5fd;
+  --glow: #14b8a6;
+  --card-bg: #ffffff;
+  --card-border: #e6e1f2;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --text: #b8b3c9;
+  --heading: #f5f3fb;
+  --muted: #8a8499;
+  --accent: #a78bfa;
+  --accent-soft: #7c5cd6;
+  --glow: #2dd4bf;
+  --card-bg: #121212;
+  --card-border: #2a2a2a;
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  transition: background-color 0.3s ease;
+  background: radial-gradient(
+      circle at 15% 10%,
+      rgba(139, 92, 246, 0.12),
+      transparent 40%
+    ),
+    radial-gradient(circle at 85% 20%, rgba(20, 184, 166, 0.1), transparent 45%),
+    var(--bg);
+}
