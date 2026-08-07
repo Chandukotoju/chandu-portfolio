@@ -18,17 +18,19 @@ export default function Hero() {
       </h1>
 
       <h2 className="mt-8 text-xl text-[var(--heading)]">
-        I'm a Backend Engineer
+        I'm a Full Stack Developer
         <span className="ml-1 inline-block h-5 w-[2px] animate-pulse bg-[var(--accent)] align-middle" />
       </h2>
 
       <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[var(--muted)]">
-        Backend Engineer with 1+ year of experience building scalable
-        serverless microservices on AWS (Lambda, API Gateway, SQS, Step
-        Functions). Skilled in Node.js, multi-LLM integration (Gemini,
-        OpenAI, Claude), and cloud-native authentication (OAuth2, JWT, Azure
-        AD). Focused on production-grade edtech platforms with AI-powered
-        automation and clean architecture.
+        Full Stack Developer with 1+ year of experience and strong
+        proficiency in backend development — building scalable serverless
+        microservices on AWS (Lambda, API Gateway, SQS, Step Functions),
+        Node.js, multi-LLM integration (Gemini, OpenAI, Claude), and
+        cloud-native authentication (OAuth2, JWT, Azure AD). Also
+        knowledgeable in frontend development with React, building
+        production-grade edtech platforms with AI-powered automation and
+        clean architecture.
       </p>
 
       <a
