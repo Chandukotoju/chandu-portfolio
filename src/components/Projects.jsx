@@ -19,13 +19,13 @@ const projects = [
   {
     title: 'PeekAZoo — Worksheet Scoring Pipeline',
     tagline:
-      'QR-verified worksheet uploads scored automatically with Gemini vision OCR.',
+      'Scores 100 worksheets in parallel, cutting a batch from 30+ min to under 1 min.',
     tools: 'AWS Lambda · S3 · SQS FIFO · Gemini Vision · QR Decoding',
     points: [
-      'Event-driven pipeline for PeekAZoo, a pre-primary edtech product.',
-      'S3 upload triggers feed SQS FIFO queues for ordered, reliable processing.',
+      'Event-driven pipeline for PeekAZoo, a pre-primary edtech product serving 100+ schools.',
+      'S3 upload triggers feed SQS FIFO queues for ordered, reliable, parallel processing.',
       "A QR code embedded in the worksheet is decoded and validated against the assigned worksheet before scoring.",
-      "Gemini vision OCR extracts and scores the learner's handwritten answers, replacing manual grading.",
+      "Gemini vision OCR extracts and scores the learner's handwritten answers, replacing static rule-based evaluation.",
     ],
     icon: 'peekazoo',
     color: '#14b8a6',
@@ -47,13 +47,14 @@ const projects = [
   {
     title: 'Carpooling Web Application',
     tagline:
-      'A ride-sharing platform for planning and managing shared commutes.',
-    tools: 'React.js · Tailwind CSS · Node.js · Express.js · MongoDB · JWT',
+      'A MERN ride-sharing platform for planning and booking shared commutes.',
+    tools: 'React.js · Tailwind CSS · Node.js · Express.js · MongoDB · JWT · REST APIs',
     points: [
-      'Ride management system for creating, editing, and deleting travel plans by origin, destination, and available seats.',
-      'JWT-based authentication for secure login and signup.',
-      'Responsive UI built with React.js and Tailwind CSS.',
+      'JWT-authenticated REST APIs in Node.js, Express, and MongoDB for ride listings, route search, and seat booking with availability updates.',
+      'Mongoose schema validation keeps ride and booking data consistent.',
+      '5+ responsive screens built with React.js and Tailwind CSS for mobile, tablet, and desktop.',
     ],
+    link: 'https://github.com/Chandukotoju/CarPoolingApp',
     icon: 'carpool',
     color: '#3b82f6',
   },
@@ -98,6 +99,17 @@ export default function Projects() {
                 </li>
               ))}
             </ul>
+            {project.link && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-4 self-start text-sm font-medium transition-opacity hover:opacity-80"
+                style={{ color: project.color }}
+              >
+                View on GitHub →
+              </a>
+            )}
           </div>
         ))}
       </div>

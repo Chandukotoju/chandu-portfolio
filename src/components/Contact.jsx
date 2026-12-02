@@ -22,7 +22,7 @@ export default function Contact() {
           GitHub
         </a>
         <a
-          href="https://linkedin.com/in/chandu-kotoju"
+          href="https://www.linkedin.com/in/chandukotoju"
           target="_blank"
           rel="noreferrer"
           className="rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] px-4 py-2 text-[var(--text)] transition-colors hover:border-[var(--accent)]/50 hover:text-[var(--heading)]"

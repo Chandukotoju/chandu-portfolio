@@ -23,14 +23,13 @@ export default function Hero() {
       </h2>
 
       <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[var(--muted)]">
-        Full Stack Developer with 1+ year of experience and strong
-        proficiency in backend development — building scalable serverless
-        microservices on AWS (Lambda, API Gateway, SQS, Step Functions),
-        Node.js, multi-LLM integration (Gemini, OpenAI, Claude), and
-        cloud-native authentication (OAuth2, JWT, Azure AD). Also
-        knowledgeable in frontend development with React, building
-        production-grade edtech platforms with AI-powered automation and
-        clean architecture.
+        Full Stack Developer with 1.5+ years of experience, specializing in
+        backend development and scalable serverless microservices on AWS
+        (Lambda, API Gateway, SQS, Step Functions). Skilled in the MERN stack
+        (MongoDB, Express.js, React, Node.js), LLM integration (Gemini,
+        OpenAI, Claude), and cloud-native authentication (OAuth2, JWT, Azure
+        AD). Delivered production-grade EdTech platforms for 100+ schools,
+        focused on AI-powered automation and clean architecture.
       </p>
 
       <a

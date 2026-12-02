@@ -4,6 +4,7 @@ const links = [
   { href: '#home', label: 'Home' },
   { href: '#work', label: 'Work' },
   { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
   { href: '#problem-solving', label: 'Problem Solving' },
   { href: '#contact', label: 'Contact' },
 ]

@@ -2,25 +2,25 @@ const bullets = [
   {
     title: 'Serverless Microservices Platform',
     subtitle:
-      'Architected a multi-tenant platform on AWS Lambda & API Gateway for PeekAZoo, supporting thousands of learners.',
+      'Architected a multi-tenant platform on AWS Lambda, API Gateway & SES for PeekAZoo, serving 100+ schools and thousands of learners.',
     color: '#8b5cf6',
   },
   {
     title: 'AI-Powered Worksheet Scoring',
     subtitle:
-      'Built an event-driven pipeline using S3 triggers, SQS FIFO queues, and AWS Textract, replacing manual OCR evaluation.',
+      'Built an event-driven pipeline (S3, SQS FIFO, Gemini vision OCR) that scores 100 worksheets in parallel, cutting a batch from 30+ min to under 1 min.',
     color: '#14b8a6',
   },
   {
     title: 'Multi-LLM Content Generation',
     subtitle:
-      'Integrated Gemini, OpenAI, and Claude behind a provider-agnostic abstraction layer for lesson plan generation.',
+      'Integrated Gemini, OpenAI, and Claude behind a provider-agnostic layer; Step Functions generate 10+ question types in parallel, cutting paper creation from hours to minutes.',
     color: '#f59e0b',
   },
   {
     title: 'SSO & CI/CD',
     subtitle:
-      'Implemented multi-provider OAuth2 (Google, Azure AD) and Bitbucket Pipelines across 6+ microservices.',
+      'Implemented OAuth2 SSO (Cognito, Google, Azure AD) for 100+ schools and Bitbucket Pipelines with parallel tests across 6+ microservices.',
     color: '#3b82f6',
   },
 ]
